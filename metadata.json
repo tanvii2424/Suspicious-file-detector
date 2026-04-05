@@ -1,0 +1,5 @@
+{
+  "name": "Suspicious File Detector",
+  "description": "A cybersecurity tool to analyze files for suspicious patterns, extensions, and content to identify potential risks.",
+  "requestFramePermissions": []
+}
